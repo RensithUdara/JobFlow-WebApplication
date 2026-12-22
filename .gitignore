@@ -5,6 +5,4 @@ web/node_modules/
 web/dist/
 node_modules
 .env.example
-.env
-.env.local
-.env.production
+config.bat
